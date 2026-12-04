@@ -1,8 +1,8 @@
-<!-- ════════════════════════════════════════════════════════════════[...]
+<!-- ════════════════════════════════════════════════════════════════
      README.md · Lucas Villagra · Cybersecurity Analyst
      Estilo: Dark Mode · Quantum Noir · Premium
      Inspiración: Linear / Vercel / GitHub Dark Default
-     ════════════════════════════════════════════════════════════════[...]
+     ════════════════════════════════════════════════════════════════ -->
      
 <!-- Separador con línea gradient -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
@@ -275,12 +275,19 @@ Monitor de eventos en tiempo real con alertas vía Telegram. Procesa eventos cr�
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=flat-square&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/LANG-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
 </td>
-<td width="50%" rowspan="3"></td>
+<td width="50%" align="center">
+<h3>🔧 <a href="https://github.com/Lucas18062025/Group-Repair"><b>@Lucas18062025/Group-Repair</b></a></h3>
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/LANG-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+</td>
 </tr>
 <tr>
 <!-- Fila 6: descripción -->
 <td width="50%" align="left" valign="top">
 Motor de mantenimiento y auditoría de seguridad para Windows 11. Limpieza inteligente + auditoría de firewall con evidencia forense.
+</td>
+<td width="50%" align="left" valign="top">
+Aplicación web para gestionar operaciones de un taller de reparación. <a href="https://group-repair.lucaslean1806.workers.dev/">Desplegado en group-repair.lucaslean1806.workers.dev</a>.
 </td>
 </tr>
 <tr>
@@ -289,6 +296,10 @@ Motor de mantenimiento y auditoría de seguridad para Windows 11. Limpieza intel
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
 <img src="https://img.shields.io/badge/NetSecurity-30363D?style=flat-square&logo=windows&logoColor=white"/>
 <img src="https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white"/>
+</td>
+<td width="50%" align="center" valign="bottom">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
 </td>
 </tr>
 </table>
