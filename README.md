@@ -276,7 +276,7 @@ Monitor de eventos en tiempo real con alertas vía Telegram. Procesa eventos cr�
 <img src="https://img.shields.io/badge/LANG-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
 </td>
 <td width="50%" align="center">
-<h3>🔧 <a href="https://github.com/Lucas18062025/Group-Repair"><b>@Lucas18062025/Group-Repair</b></a></h3>
+<h3>🔧 <a href="https://github.com/Lucas18062025/Group-Repair"><b>Group-Repair</b></a></h3>
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=flat-square&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/LANG-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 </td>
